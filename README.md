@@ -33,13 +33,13 @@ Implemented in graph.py using pygame:
 
 ---
 
-##Instructions
+## Instructions
 
-###Requirements
+### Requirements
 * Python 3.8+
 * Dependencies listed in requirements.txt
 
-###Basic commands (Makefile):
+### Basic commands (Makefile):
 
 * Initialize and install deps:
 make install
@@ -55,7 +55,7 @@ The Makefile creates a virtualenv in venv by default. Linters are configured to 
 
 ---
 
-##Project layout (key files)
+## Project layout (key files)
 
 class_def.py — data models (Hub, Connection, Graph, Drone)
 parser.py — parse textual map config into models
